@@ -21,7 +21,7 @@ export function HeroSection() {
       <div className="container relative z-10 grid items-center gap-10 lg:grid-cols-[1.02fr_.98fr] lg:gap-16">
         <div id="inicio" className="section-anchor max-w-2xl">
           <p className="eyebrow">MYV · ODONTOLOGÍA EN MERLO</p>
-          <h1><span className="hero-highlight">Más de 25 años de trayectoria</span> en odontología.</h1>
+          <h1><span className="hero-highlight">Más de 30 años de trayectoria</span> en odontología.</h1>
           <p className="hero-copy">
             Conocé nuestros tratamientos, desde limpieza dental y restauraciones hasta implantes y ortodoncia. Escribinos para consultar por un turno.
           </p>

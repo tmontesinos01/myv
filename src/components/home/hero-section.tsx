@@ -23,7 +23,7 @@ export function HeroSection() {
           <p className="eyebrow">MYV · ODONTOLOGÍA EN MERLO</p>
           <h1><span className="hero-highlight">Más de 30 años de trayectoria</span> en odontología.</h1>
           <p className="hero-copy">
-            Conocé nuestros tratamientos, desde limpieza dental y restauraciones hasta implantes y ortodoncia. Escribinos para consultar por un turno.
+            Conocé nuestros tratamientos: limpieza, restauraciones, implantes y ortodoncia.
           </p>
           <div className="hero-actions mt-8 flex flex-col gap-3 sm:flex-row">
             <a className="button-primary" href="#tratamientos">Ver tratamientos</a>

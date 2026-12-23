@@ -17,50 +17,64 @@ export type Professional = { id: string; name: string; specialty: string; licens
 export type Testimonial = { quote: string; author: string }
 export type FaqItem = { question: string; answer: string }
 
+
 export const treatments: Treatment[] = [
   {
-    name: 'Extracciones',
-    description: 'Cuidamos tu salud bucal cuando un diente no se puede conservar. Evaluamos si necesitás una extracción.',
+    name: 'Extracciones dentales',
+    description:
+      'Evaluamos cada caso cuando un diente no puede conservarse y requiere una extracción.',
     tone: 'blue',
     image: extractionsImage,
-    imageAlt: 'Profesional con guantes sosteniendo instrumental para una extracción dental.',
+    imageAlt:
+      'Profesional odontológico preparando el instrumental para una extracción dental.',
   },
   {
     name: 'Arreglos y restauraciones',
-    description: 'Reparamos dientes dañados para ayudarte a recuperar la comodidad al masticar.',
+    description:
+      'Tratamos caries, fracturas y otras lesiones para recuperar la forma y funcionalidad dental.',
     tone: 'sand',
     image: restorationsImage,
-    imageAlt: 'Aplicación de una lámpara de fotocurado durante un tratamiento dental.',
+    imageAlt:
+      'Tratamiento de restauración dental con lámpara de fotocurado.',
   },
   {
     name: 'Implantes dentales',
-    description: 'Una opción para reemplazar dientes perdidos y recuperar la masticación, con evaluación previa.',
+    description:
+      'Reemplazá piezas dentales ausentes con implantes que sirven de soporte para dientes artificiales.',
     tone: 'navy',
     image: implantsImage,
-    imageAlt: 'Modelo dental que muestra un implante y su corona junto a dientes naturales.',
+    imageAlt:
+      'Modelo odontológico de un implante dental con corona.',
   },
   {
     name: 'Limpieza dental',
-    description: 'Cuidá tus dientes y encías con una limpieza profesional y consejos para tu higiene diaria.',
+    description:
+      'Limpieza profesional que ayuda a eliminar placa y sarro, y a cuidar dientes y encías.',
     tone: 'sky',
     image: cleaningImage,
-    imageAlt: 'Profesionales realizando una limpieza dental en el consultorio.',
+    imageAlt:
+      'Profesional realizando una limpieza dental en consultorio.',
   },
   {
     name: 'Ortodoncia',
-    description: 'Mejorá la alineación de tus dientes y tu mordida. Evaluamos las alternativas para tu sonrisa.',
+    description:
+      'Evaluamos tu caso para corregir la posición dental y mejorar tu mordida.',
     tone: 'navy',
     image: orthodonticsImage,
-    imageAlt: 'Modelo de dientes con brackets y bandas de colores para ortodoncia.',
+    imageAlt:
+      'Modelo dental que muestra un tratamiento de ortodoncia con brackets.',
   },
   {
-    name: 'Reparaciones dentales',
-    description: 'Evaluamos opciones de reparación para ayudarte a volver a comer y sonreír con comodidad.',
+    name: 'Prótesis dentales',
+    description:
+      'Alternativas protésicas personalizadas para reemplazar piezas ausentes y recuperar estética y funcionalidad.',
     tone: 'blue',
     image: repairsImage,
-    imageAlt: 'Manos con guantes puliendo una prótesis dental con instrumental especializado.',
+    imageAlt:
+      'Profesional trabajando en el pulido y acabado de una prótesis dental.',
   },
-]
+];
+
 
 export const professionals: Professional[] = [
   { id: 'professional-1', name: '[PENDIENTE] Nombre profesional', specialty: '[PENDIENTE] Especialidad', license: '[PENDIENTE] Matrícula' },
@@ -73,5 +87,5 @@ export const faqs: FaqItem[] = [
   { question: '¿Qué puedo esperar en la primera consulta?', answer: 'Vamos a conocer tu motivo de consulta, revisar tu salud bucal y conversar sobre las alternativas posibles. La primera charla es un espacio para que puedas preguntar todo lo que necesites.' },
   // { question: '¿Trabajan con obras sociales?', answer: 'Consultanos por WhatsApp para confirmar las obras sociales y prepagas disponibles.' },
   { question: '¿Atienden urgencias?', answer: 'Escribinos para contarnos qué necesitás y consultar la disponibilidad del centro.' },
-  { question: '¿Qué formas de pago aceptan?', answer: 'Aceptamos todos los medios de pago, para que elijas el que te resulte más cómodo.' },
+  { question: '¿Qué formas de pago aceptan?', answer: 'Escribinos para consultar las formas de pago disponibles.' },
 ]

@@ -11,6 +11,7 @@ import { TrustBar } from '@/src/components/home/trust-bar'
 import { SectionTabs } from '@/src/components/section-tabs'
 import { SiteFooter } from '@/src/components/site-footer'
 import { SiteHeader } from '@/src/components/site-header'
+import { StickyInstagram } from '@/src/components/sticky-instagram'
 import { StickyWhatsApp } from '@/src/components/sticky-whatsapp'
 
 export default function Page() {
@@ -30,6 +31,7 @@ export default function Page() {
         <ContactSection />
       </main>
       <SiteFooter />
+      <StickyInstagram />
       <StickyWhatsApp />
     </>
   )
